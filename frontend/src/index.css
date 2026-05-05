@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-parchment: #F5F5F0;
+  --color-gold: #C5A059;
+  --color-navy: #0A192F;
+  
+  /* Dark Mode Palette: Obsidian & Offwhite */
+  --color-obsidian: #0D1117;
+  --color-offwhite: #E6EDF3;
+  --color-bronze: #8C6A3C;
+  
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'EB Garamond', serif;
+  
+  /* Reset all border radii to 0 */
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-full: 0px;
+}
+
+@layer base {
+  html, body {
+    background-color: var(--color-parchment);
+    color: var(--color-navy);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
